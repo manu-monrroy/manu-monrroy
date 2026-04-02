@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi!!! I'm Manu 🌈
 
-<!--
-**manu-monrroy/manu-monrroy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##🎓 Systems Engineering Student @ UTP (2nd Semester)
+I'm passionate about technology and creative development. Currently learning the ropes of programming and building my path in the tech world!
 
-Here are some ideas to get you started:
+## 💼 About me:
+- Current Focus: Mastering C (it's difficult!)
+- Interests: Creative coding, problem-solving, and documenting my progress
+- I'm also learning english 🥲
+- Professional in process...
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Semester Goals:
+- [ ] Level up my programming logic.
+- [ ] Share my UTP workshop projects here.
+- [ ] Keep learning and growing!
+
+---
+
+### 📫 How to reach me:
+* Check out my repositories to see what I'm building
+* (Note: its a disaster, but is fun to learn)
