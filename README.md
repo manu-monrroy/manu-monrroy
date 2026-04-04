@@ -6,7 +6,7 @@ I'm passionate about technology and creative development. Currently learning the
 ## 💼 About me:
 - Current Focus: Mastering C (it's difficult!)
 - Interests: Creative coding, problem-solving, and documenting my progress
-- I'm also learning english 🥲
+- I'm also learning english 🥲 Sorry if anything is unclear or sounds strange 😞
 - Professional in process...
 
 ## 🚀 Semester Goals:
